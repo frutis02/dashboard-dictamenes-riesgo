@@ -96,7 +96,7 @@ def extraer_shap(df: pd.DataFrame) -> pd.DataFrame:
     )
 
 # Ajusta la ruta si el CSV está dentro de otra subcarpeta
-df = cargar_datos(r"C:\Users\fruti\OneDrive\Documentos\uni\OCTAVO SEMESTRE\PROBLEMA PROTOTÍPICO 8°\Torneo_Algoritmos_Hipotecario\dictamenes_cognitivos_alto_riesgo.csv")
+df = cargar_datos("dictamenes_cognitivos_alto_riesgo.csv")
 
 # 3. Encabezado y filtro rápido opcional
 col_titulo, col_filtro = st.columns([3, 1])
